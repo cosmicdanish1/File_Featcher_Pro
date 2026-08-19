@@ -1,0 +1,61 @@
+Subject: File Fetcher Pro - Quick Start Guide
+
+Hi Team,
+
+I've developed File Fetcher Pro - a tool to easily download/upload files from our private servers through the gateway.
+
+📥 DOWNLOAD: FileFetcherPro.exe (attached)
+
+🚀 QUICK START (5 MINUTES):
+
+1. LAUNCH
+   - Double-click FileFetcherPro.exe
+   - No installation needed!
+
+2. SETUP (First Time Only)
+   LEFT SIDE - Fill in:
+   - Gateway Host: Your gateway IP
+   - Gateway User: Your username  
+   - Gateway Key: Click 📁 to select .pem file
+   - Private Host: Your server IP
+   - Private User: Your username
+   - Private Key: Click 📁 to select .pem file
+   
+   Click "Save" and name your profile!
+
+3. CONNECT
+   - Click "🔗 Connect to Server"
+   - Wait for "● Connected" (green)
+   - Files appear automatically!
+
+4. USE IT
+   - BROWSE: Double-click folders
+   - DOWNLOAD: Click file → Click "⬇️ Download"
+   - UPLOAD: Click "⬆️ Upload" → Select file
+
+💡 NEXT TIME:
+   - Select profile → Click "Load" → Click "Connect"
+   - That's it!
+
+✨ FEATURES:
+   ✓ Save multiple server profiles
+   ✓ Browse files easily
+   ✓ Download with progress tracking
+   ✓ Upload files to server
+   ✓ Activity logs
+   ✓ No installation required
+
+📞 NEED HELP?
+   Contact: Md Danish Qureshi
+   Phone: +91 7692829866
+
+🔒 REQUIREMENTS:
+   - Windows 10/11
+   - Your .pem key files
+   - Server credentials
+
+That's all! Super simple to use.
+
+Best regards,
+Md Danish Qureshi
++91 7692829866

@@ -1,0 +1,242 @@
+Subject: File Fetcher Pro - SSH/SFTP File Transfer Tool
+
+Dear Team,
+
+I'm excited to share with you the File Fetcher Pro application - a professional SSH/SFTP file transfer tool that I've developed to simplify secure file operations on remote servers.
+
+================================================================================
+WHAT IS FILE FETCHER PRO?
+================================================================================
+
+File Fetcher Pro is a Windows desktop application that allows you to:
+- Connect to private servers through a gateway (bastion/jump host)
+- Browse files and folders on remote servers
+- Download files from servers to your computer
+- Upload files from your computer to servers
+- Save connection profiles for quick access to multiple servers
+- Track all operations with detailed activity logs
+
+This tool is perfect for accessing files on secure private servers that require gateway authentication.
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+- Windows 10 or Windows 11
+- SSH key files (.pem format) for authentication
+- Network access to your gateway server
+- Server credentials (host IP, username, key file)
+
+No Python or additional software installation required!
+
+================================================================================
+HOW TO GET STARTED
+================================================================================
+
+STEP 1: DOWNLOAD THE APPLICATION
+- Download FileFetcherPro.exe (attached or from shared location)
+- Save it to any folder on your computer
+- No installation needed - just double-click to run!
+
+STEP 2: FIRST TIME SETUP
+1. Double-click FileFetcherPro.exe to launch
+2. You'll see a welcome screen with my contact information
+3. The application has two main sections:
+   - LEFT SIDE: Connection settings and profiles
+   - RIGHT SIDE: File browser and activity logs
+
+STEP 3: CONFIGURE YOUR CONNECTION
+Fill in the following details on the left side:
+
+GATEWAY SERVER (Bastion Host):
+- Gateway Host: Enter your gateway server IP address
+  Example: 52.89.10.241
+- Gateway User: Enter your gateway username
+  Example: ec2-user
+- Gateway Key File: Click the folder icon (📁) to browse and select your gateway .pem key file
+
+PRIVATE SERVER:
+- Private Host: Enter your private server IP address
+  Example: 10.1.1.19
+- Private User: Enter your private server username
+  Example: ubuntu
+- Private Key File: Click the folder icon (📁) to browse and select your private server .pem key file
+
+STEP 4: SAVE YOUR PROFILE (IMPORTANT!)
+1. After filling in all details, click the "Save" button at the top
+2. Enter a profile name (e.g., "Production Server", "Test Environment")
+3. Click OK
+4. Your profile is now saved! You won't need to fill these details again
+
+STEP 5: CONNECT TO SERVER
+1. Click the "🔗 Connect to Server" button
+2. Watch the activity log at the bottom - you'll see:
+   - 🔄 Connecting to gateway...
+   - ✓ Connected to gateway
+   - 🔄 Creating tunnel to private server...
+   - ✓ Tunnel created
+   - 🔄 Connecting to private server...
+   - ✓ Connected to private server
+   - ✓ SFTP session opened
+3. Status indicator changes to "● Connected" (green)
+4. Files from the server appear automatically on the right side
+
+================================================================================
+HOW TO USE THE APPLICATION
+================================================================================
+
+BROWSING FILES:
+- Files and folders are displayed on the right side
+- 📁 = Folder, 📄 = File
+- Double-click any folder to open it
+- Click "⬆️ Up" button to go to parent directory
+- Type a path in the Path field and click "📁 Browse" to navigate directly
+- Click "🔄 Refresh" to reload the current directory
+
+DOWNLOADING FILES:
+1. Click on a file (single click to select)
+2. Click the "⬇️ Download Selected File" button
+3. Choose where to save the file on your computer
+4. Watch the progress in the activity log
+5. You'll see a success message when download completes
+
+UPLOADING FILES:
+1. Make sure you're connected to the server
+2. Navigate to the folder where you want to upload
+3. Click the "⬆️ Upload File to Server" button
+4. Select the file from your computer
+5. Confirm the upload
+6. Watch the progress in the activity log
+7. The file will appear in the file list automatically
+
+USING SAVED PROFILES (NEXT TIME):
+1. Open the application
+2. Select your profile from the dropdown at the top
+3. Click "Load" button
+4. All connection details are filled automatically
+5. Click "🔗 Connect to Server"
+6. Done! Much faster than typing everything again
+
+SWITCHING BETWEEN SERVERS:
+1. Click "🔌 Disconnect" button
+2. Select a different profile from the dropdown
+3. Click "Load"
+4. Click "🔗 Connect to Server"
+5. You're now connected to a different server!
+
+================================================================================
+TIPS FOR BEST EXPERIENCE
+================================================================================
+
+1. SAVE PROFILES: Always save your connection details as profiles. This saves time and prevents typing errors.
+
+2. USE DESCRIPTIVE NAMES: Name your profiles clearly (e.g., "Production DB Server", "Test Environment", "Backup Server")
+
+3. KEEP .PEM FILES SAFE: Store your SSH key files in a secure location and remember where they are.
+
+4. CHECK THE LOGS: The activity log at the bottom shows everything that's happening. If something goes wrong, check the logs first.
+
+5. DOUBLE-CLICK FOLDERS: The fastest way to navigate is to double-click folders to open them.
+
+6. VERIFY BEFORE UPLOAD: When uploading, a confirmation dialog shows exactly where the file will go. Always verify this is correct.
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+PROBLEM: "Gateway key not found" error
+SOLUTION: Click the folder icon (📁) next to the key field and browse to select your .pem file
+
+PROBLEM: Connection timeout or fails
+SOLUTION: 
+- Verify the gateway host IP is correct
+- Check that your username is correct
+- Ensure the .pem file path is correct
+- Verify you have network connectivity
+- Check with your system administrator if servers are running
+
+PROBLEM: Can't see any files
+SOLUTION:
+- Make sure status shows "● Connected" (green)
+- Click the "🔄 Refresh" button
+- Try navigating to a different path (e.g., /home/ubuntu or /tmp)
+
+PROBLEM: Download button is disabled
+SOLUTION: You need to connect to the server first. Click "🔗 Connect to Server"
+
+PROBLEM: Upload fails
+SOLUTION:
+- Verify you have write permissions on the server
+- Check that the destination folder exists
+- Ensure you're not trying to upload to a read-only location
+
+================================================================================
+FEATURES OVERVIEW
+================================================================================
+
+✓ Save unlimited connection profiles
+✓ Quick switch between multiple servers
+✓ Browse remote files and folders with ease
+✓ Download files with progress tracking
+✓ Upload files to remote servers
+✓ Activity logs with timestamps
+✓ Clean, modern, easy-to-use interface
+✓ No installation required - portable application
+✓ Secure SSH/SFTP connections
+
+================================================================================
+SECURITY & PRIVACY
+================================================================================
+
+- All connections use SSH encryption
+- Your passwords are never stored
+- .pem key files remain on your computer
+- Connection profiles don't save key file contents
+- All data transfer is encrypted end-to-end
+
+================================================================================
+SUPPORT & CONTACT
+================================================================================
+
+If you need any help or have questions about using File Fetcher Pro:
+
+Created by: Md Danish Qureshi
+Contact: +91 7692829866
+
+Feel free to reach out if you:
+- Need help setting up your first connection
+- Have questions about any features
+- Encounter any issues
+- Want to suggest improvements
+
+I'm here to help ensure you have a smooth experience with the application!
+
+================================================================================
+GETTING STARTED CHECKLIST
+================================================================================
+
+Before you start, make sure you have:
+□ FileFetcherPro.exe downloaded
+□ Gateway server IP address
+□ Gateway username
+□ Gateway .pem key file
+□ Private server IP address
+□ Private server username
+□ Private server .pem key file
+□ Network access to gateway server
+
+Once you have all these, you're ready to go!
+
+================================================================================
+
+I hope you find File Fetcher Pro useful for your daily file transfer needs. The application is designed to be simple yet powerful, making secure file operations easy and efficient.
+
+If you have any feedback or suggestions for improvements, please don't hesitate to reach out.
+
+Best regards,
+Md Danish Qureshi
++91 7692829866
+
+P.S. Remember to save your connection profiles after the first setup - it will save you a lot of time in the future!
+
+================================================================================
